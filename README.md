@@ -44,3 +44,21 @@ No screenshots have been captured; the text transcript is genuine assistant-run 
 
 ## Limitations
 Single-owner local file scenario only; no ACLs, SELinux, network shares, production systems or actual customer data. Personal reproduction and portfolio deployment remain pending.
+
+## Hands-on Verification
+
+On December 28, 2026, I executed this simulated troubleshooting lab in Google Cloud Shell using a non-root Linux account.
+
+### Verified Results
+
+- Successfully reproduced a file-access error.
+- Identified incorrect file permissions.
+- Restored owner-only read access.
+- Verified permission mode 400.
+- Confirmed successful retrieval of file contents.
+
+### Execution Evidence
+
+![Linux troubleshooting verification](lab-verification.webp)
+
+This project is an independent simulated IT support lab, not a production incident.
