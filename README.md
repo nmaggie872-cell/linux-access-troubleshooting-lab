@@ -59,6 +59,6 @@ On December 28, 2026, I executed this simulated troubleshooting lab in Google Cl
 
 ### Execution Evidence
 
-![Linux troubleshooting verification](lab-verification.webp)
+![Linux troubleshooting verification](lab-verification.png)
 
 This project is an independent simulated IT support lab, not a production incident.
