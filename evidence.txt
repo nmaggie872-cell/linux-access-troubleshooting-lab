@@ -1,11 +1,14 @@
+Privacy-redacted personal Google Cloud Shell execution transcript (December 28, 2026).
+Account identifiers, group memberships, temporary paths and timestamps redacted. Technical results unchanged.
+
 --- Diagnosis ---
-nmaggie872
-uid=1000(nmaggie872) gid=1000(nmaggie872) groups=1000(nmaggie872),4(adm),27(sudo),998(docker)
-drwx------ 2 nmaggie872 nmaggie872 4096 Dec 28 19:35 /tmp/tmp.fLUqDixe0I
----------- 1 nmaggie872 nmaggie872 17 Dec 28 19:35 /tmp/tmp.fLUqDixe0I/report.txt
-cat: /tmp/tmp.fLUqDixe0I/report.txt: Permission denied
+[username redacted]
+[identity and group memberships redacted]
+drwx------ 2 [owner] [group] 4096 [timestamp] [temporary directory]
+---------- 1 [owner] [group] 17 [timestamp] [temporary directory]/report.txt
+cat: [temporary directory]/report.txt: Permission denied
 Expected read failure observed
 --- Resolution ---
--r-------- 1 nmaggie872 nmaggie872 17 Dec 28 19:35 /tmp/tmp.fLUqDixe0I/report.txt
+-r-------- 1 [owner] [group] 17 [timestamp] [temporary directory]/report.txt
 Simulated report
 PASS: owner read restored; mode 400 verified
