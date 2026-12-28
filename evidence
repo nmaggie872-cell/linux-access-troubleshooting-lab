@@ -1,0 +1,11 @@
+--- Diagnosis ---
+nobody
+uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)
+drwx------ 2 nobody nogroup 4096 Dec 28 19:16 /tmp/tmp.1NmsjJklXK
+---------- 1 nobody nogroup 17 Dec 28 19:16 /tmp/tmp.1NmsjJklXK/report.txt
+cat: /tmp/tmp.1NmsjJklXK/report.txt: Permission denied
+Expected read failure observed
+--- Resolution ---
+-r-------- 1 nobody nogroup 17 Dec 28 19:16 /tmp/tmp.1NmsjJklXK/report.txt
+Simulated report
+PASS: owner read restored; mode 400 verified
