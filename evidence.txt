@@ -1,11 +1,11 @@
 --- Diagnosis ---
-nobody
-uid=65534(nobody) gid=65534(nogroup) groups=65534(nogroup)
-drwx------ 2 nobody nogroup 4096 Dec 28 19:16 /tmp/tmp.1NmsjJklXK
----------- 1 nobody nogroup 17 Dec 28 19:16 /tmp/tmp.1NmsjJklXK/report.txt
-cat: /tmp/tmp.1NmsjJklXK/report.txt: Permission denied
+nmaggie872
+uid=1000(nmaggie872) gid=1000(nmaggie872) groups=1000(nmaggie872),4(adm),27(sudo),998(docker)
+drwx------ 2 nmaggie872 nmaggie872 4096 Dec 28 19:35 /tmp/tmp.fLUqDixe0I
+---------- 1 nmaggie872 nmaggie872 17 Dec 28 19:35 /tmp/tmp.fLUqDixe0I/report.txt
+cat: /tmp/tmp.fLUqDixe0I/report.txt: Permission denied
 Expected read failure observed
 --- Resolution ---
--r-------- 1 nobody nogroup 17 Dec 28 19:16 /tmp/tmp.1NmsjJklXK/report.txt
+-r-------- 1 nmaggie872 nmaggie872 17 Dec 28 19:35 /tmp/tmp.fLUqDixe0I/report.txt
 Simulated report
 PASS: owner read restored; mode 400 verified
